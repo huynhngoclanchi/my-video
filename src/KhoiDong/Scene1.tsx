@@ -155,7 +155,7 @@ const Classroom: React.FC = () => {
           paddingTop: 40,
         }}
       >
-        <div style={{ fontSize: 40, opacity: 0.85 }}>Thứ Hai — Giờ sinh hoạt lớp</div>
+        <div style={{ fontSize: 40, opacity: 0.85 }}>Thứ Sáu — Giờ sinh hoạt lớp</div>
         <div style={{ fontSize: 66, fontWeight: 800, marginTop: 24 }}>HỘI THI VĂN NGHỆ CỦA TRƯỜNG</div>
         <div style={{ fontSize: 44, marginTop: 20, color: C.yellow }}>
           Đăng kí tham gia: Tổ 1 …… Tổ 2 ……
