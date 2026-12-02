@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Sequence, interpolate, useCurrentFrame } from "remotion";
 import { C, FONT, clamp, useAppear } from "./ui";
+import { Voice } from "./Voice";
 
 /** Nhân vật vẽ đơn giản bằng SVG */
 const Person: React.FC<{
@@ -191,6 +192,8 @@ const Classroom: React.FC = () => {
           text="Dạ, em viết chương trình Python cho nhanh ạ!"
         />
       </div>
+      <Voice id="co1" from={62} />
+      <Voice id="lt1" from={272} />
     </AbsoluteFill>
   );
 };

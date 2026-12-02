@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Sequence, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { Voice } from "./Voice";
 import { C, FONT, Highlight, SceneTag, ScreenView, Subtitle, clamp, useAppear } from "./ui";
 
 const Callout: React.FC<{ from: number; text: string; color?: string; x: number; y: number; size?: number }> = ({
@@ -95,6 +96,7 @@ export const Scene3: React.FC = () => {
         from={PLAY + 70}
         to={SCENE3_FRAMES}
       />
+      <Voice id="lt2" from={PLAY + 72} />
     </AbsoluteFill>
   );
 };
@@ -132,6 +134,7 @@ export const Scene4: React.FC = () => {
         from={PLAY + 15}
         to={SCENE4_FRAMES}
       />
+      <Voice id="lt3" from={PLAY + 17} />
     </AbsoluteFill>
   );
 };
