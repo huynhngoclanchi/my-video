@@ -85,7 +85,7 @@ export const ScreenView: React.FC<{
             trimBefore={video.trimBefore}
             trimAfter={video.trimAfter}
             playbackRate={video.playbackRate ?? 1}
-            volume={0.7}
+            muted
             style={{ width: SRC_W, height: SRC_H }}
           />
         ) : null}
