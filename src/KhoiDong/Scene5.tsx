@@ -5,7 +5,7 @@ import { Voice } from "./Voice";
 
 /** Thời gian cho học sinh suy nghĩ (giây) – đổi số này để tăng/giảm */
 export const THINK_SECONDS = 60;
-const INTRO = 8 * 30; // 8 giây đầu: hiện và đọc 2 câu hỏi
+const INTRO = 16 * 30; // 16 giây đầu: hiện và cô đọc 2 câu hỏi
 const OUTRO = 3 * 30; // 3 giây cuối: "Hết giờ"
 export const SCENE5_FRAMES = INTRO + THINK_SECONDS * 30 + OUTRO;
 
@@ -171,13 +171,13 @@ export const Scene5: React.FC = () => {
         <Question from={30} n={1} color={C.yellow}>
           Chương trình đã dùng lệnh nào để nhận dữ liệu từ bàn phím? Lệnh đó có cú pháp và chức năng như thế nào?
         </Question>
-        <Question from={110} n={2} color="#7fd1ff">
+        <Question from={225} n={2} color="#7fd1ff">
           Cùng là 12 và 5, vì sao <Code>print(12 + 5)</Code> ra <b>17</b> mà chương trình lại ra <b>125</b>?
         </Question>
       </div>
       <Countdown />
       <Voice id="cau1" from={30} />
-      <Voice id="cau2" from={330} />
+      <Voice id="cau2" from={235} />
     </AbsoluteFill>
   );
 };
